@@ -1,5 +1,7 @@
 # Community Learning Center
 
+[![Intro video preview: click to watch the full video with sound](video/preview.gif)](video/clc-intro.mp4)
+
 A website for a community learning center. It manages learners, volunteer instructors, classes, attendance, progress notes and notices. It has no server: everything runs in the browser and data is saved in `localStorage`.
 
 CSE326 project.
