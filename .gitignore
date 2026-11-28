@@ -4,3 +4,6 @@
 *.mp3
 *.wav
 *.mov
+
+# ...except the project intro video
+!video/clc-intro.mp4

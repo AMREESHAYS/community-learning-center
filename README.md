@@ -4,6 +4,10 @@ A website for a community learning center. It manages learners, volunteer instru
 
 CSE326 project.
 
+## Intro video
+
+A 2-minute walkthrough of the HTML, CSS and JavaScript, with the site in action: [video/clc-intro.mp4](video/clc-intro.mp4) (subtitles: [video/clc-intro.srt](video/clc-intro.srt)).
+
 ## Team
 
 | Member | Part |
